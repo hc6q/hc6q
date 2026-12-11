@@ -17,7 +17,7 @@ I build software for the web and am interested in systems programming, software 
 
 ## Systems development
 
-- [Rottweiler](https://github.com/hc6q/Rottweiler) — My ongoing adaptation of [Husk](https://github.com/Leviidev/Husk) to support Android emulation on iOS without JIT, using QEMU's TCI interpreter. Experimental; interactive APK execution on physical iPhones is not yet confirmed.
+- [Rottweiler](https://github.com/hc6q/Rottweiler) — My ongoing adaptation of [Husk](https://github.com/Leviidev/Husk) to support Android emulation on iOS without JIT, using QEMU's TCI interpreter. Experimental.
 
 ## Freelance interests
 
