@@ -1,4 +1,4 @@
-# hc6q | Web & Automation Developer
+# hc6q | Software Developer & Independent AI Researcher
 
 I build software for the web and am interested in systems programming, software architecture, and open source. I'm based in Brazil and fluent in English.
 
@@ -19,8 +19,18 @@ I build software for the web and am interested in systems programming, software 
 
 - [Rottweiler](https://github.com/hc6q/Rottweiler) — My ongoing adaptation of [Husk](https://github.com/Leviidev/Husk) to support Android emulation on iOS without JIT, using QEMU's TCI interpreter. Experimental.
 
+## Independent AI research
+
+I conduct independent experiments on language models, focusing on weight compressibility, activation dynamics, attention mechanisms and KV cache efficiency.
+
+- Experimental analysis of Pythia and GPT-2 checkpoints using Python and PyTorch.
+- Reproducible experimental pipelines, statistical analysis and CPU inference benchmarks.
+- Hypothesis-driven experiments, documentation of negative results and technical manuscripts in LaTeX.
+
+This research is currently private and has not undergone peer review.
+
 ## Freelance interests
 
-Remote, project-based work involving web development, Python automation, API integrations, bug fixes and technical documentation.
+Remote, project-based work involving web development, Python automation, API integrations, bug fixes, technical documentation, AI evaluation and research engineering.
 
 Open to discussing project scope, deliverables and collaboration through GitHub.
