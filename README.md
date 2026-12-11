@@ -19,13 +19,6 @@ I build software for the web and am interested in systems programming, software 
 
 - [Rottweiler](https://github.com/hc6q/Rottweiler) — My ongoing adaptation of [Husk](https://github.com/Leviidev/Husk) to support Android emulation on iOS without JIT, using QEMU's TCI interpreter. Experimental; interactive APK execution on physical iPhones is not yet confirmed.
 
-## Personal forks
-
-Open-source projects adapted for my own needs:
-
-- [Aura Health](https://github.com/hc6q/aura-health) — SwiftUI health application fork.
-- [ZeppOS-AiChat](https://github.com/hc6q/ZeppOS-AiChat) — AI chat application fork for Zepp OS.
-
 ## Freelance interests
 
 Remote, project-based work involving web development, Python automation, API integrations, bug fixes and technical documentation.
