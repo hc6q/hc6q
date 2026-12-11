@@ -15,6 +15,10 @@ I build software for the web and am interested in systems programming, software 
 | [GymAI](https://github.com/hc6q/GymAI) | Self-hosted web application using FastAPI, SQLite and JavaScript, with optional AI integration. |
 | [Stremio Volume Keeper](https://github.com/hc6q/stremio-volume-keeper) | Browser extension that preserves video volume preferences. |
 
+## Systems development
+
+- [Rottweiler](https://github.com/hc6q/Rottweiler) — My ongoing adaptation of [Husk](https://github.com/Leviidev/Husk) to support Android emulation on iOS without JIT, using QEMU's TCI interpreter. Experimental; interactive APK execution on physical iPhones is not yet confirmed.
+
 ## Personal forks
 
 Open-source projects adapted for my own needs:
