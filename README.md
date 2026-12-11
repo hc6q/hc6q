@@ -13,9 +13,14 @@ I build software for the web and am interested in systems programming, software 
 | Project | Overview |
 | --- | --- |
 | [GymAI](https://github.com/hc6q/GymAI) | Self-hosted web application using FastAPI, SQLite and JavaScript, with optional AI integration. |
-| [Aura Health](https://github.com/hc6q/aura-health) | Native SwiftUI application for organizing personal health data. |
-| [ZeppOS-AiChat](https://github.com/hc6q/ZeppOS-AiChat) | Community fork of an AI chat application for Zepp OS, focused on maintenance and integration updates. |
 | [Stremio Volume Keeper](https://github.com/hc6q/stremio-volume-keeper) | Browser extension that preserves video volume preferences. |
+
+## Personal forks
+
+Open-source projects adapted for my own needs:
+
+- [Aura Health](https://github.com/hc6q/aura-health) — SwiftUI health application fork.
+- [ZeppOS-AiChat](https://github.com/hc6q/ZeppOS-AiChat) — AI chat application fork for Zepp OS.
 
 ## Freelance interests
 
