@@ -17,7 +17,6 @@ Based in Brazil · Open to remote collaboration
 | --- | --- | --- |
 | [Search-Win](https://github.com/hc6q/Search-Win) | Experimental Windows port of Search, a minimalist browser originally built for macOS. Includes tabs, split views, reading mode, extensions and local profiles. | C#, .NET 8, WinForms, WebView2 |
 | [Subvocal Project](https://github.com/hc6q/subvocal-project) | Modular simulation of subvocalization reading using physical signal models, digital signal processing and neural-network classification. | Python, NumPy, SciPy, signal processing, ML |
-| [Aura Health](https://github.com/hc6q/aura-health) | Private health-data dashboard for vitals, lab results, habits and notes, with optional AI assistance and Apple ecosystem integration. | Swift, SwiftUI, SwiftData, HealthKit, CloudKit |
 | [Rottweiler](https://github.com/hc6q/Rottweiler) | Experimental No-JIT approach to running Android APKs on iOS, based on Husk and QEMU's TCI interpreter. | C/C++, Swift, QEMU, iOS |
 | [GymAI](https://github.com/hc6q/GymAI) | Self-hosted workout journal for weekly planning, set logging and training history, with an optional AI assistant. | Python, FastAPI, SQLite, JavaScript, Docker |
 | [Stremio Volume Keeper](https://github.com/hc6q/stremio-volume-keeper) | Browser extension that remembers and restores the selected Stremio Web playback volume between episodes. | JavaScript, browser APIs |
