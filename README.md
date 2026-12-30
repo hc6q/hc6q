@@ -1,36 +1,35 @@
-# hc6q | Software Developer & Independent AI Researcher
+# hc6q | Software Developer & Independent Researcher
 
-I build software for the web and am interested in systems programming, software architecture, and open source. I'm based in Brazil and fluent in English.
+I build software across desktop, web, mobile, and systems-level projects. My work ranges from native Windows applications and self-hosted tools to experimental emulation and signal-processing research.
 
-## Skills
+Based in Brazil · Open to remote collaboration
 
-- Python, JavaScript, HTML and CSS
-- Basic PHP
-- Interests and project experience: APIs, automation, Rust, TypeScript and Swift
+## What I work with
 
-## Selected projects
+- **Languages:** C#, Python, Swift, JavaScript, TypeScript, Rust
+- **Platforms:** Windows, iOS, macOS, web
+- **Technologies:** .NET, WinForms, WebView2, SwiftUI, FastAPI, SQLite, Docker, PyTorch/TensorFlow
+- **Areas of interest:** systems programming, application architecture, AI/ML experimentation, emulation, signal processing, privacy-conscious software
 
-| Project | Overview |
-| --- | --- |
-| [GymAI](https://github.com/hc6q/GymAI) | Self-hosted web application using FastAPI, SQLite and JavaScript, with optional AI integration. |
-| [Stremio Volume Keeper](https://github.com/hc6q/stremio-volume-keeper) | Browser extension that preserves video volume preferences. |
+## Featured projects
 
-## Systems development
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [Search-Win](https://github.com/hc6q/Search-Win) | Experimental Windows port of Search, a minimalist browser originally built for macOS. Includes tabs, split views, reading mode, extensions and local profiles. | C#, .NET 8, WinForms, WebView2 |
+| [Subvocal Project](https://github.com/hc6q/subvocal-project) | Modular simulation of subvocalization reading using physical signal models, digital signal processing and neural-network classification. | Python, NumPy, SciPy, signal processing, ML |
+| [Aura Health](https://github.com/hc6q/aura-health) | Private health-data dashboard for vitals, lab results, habits and notes, with optional AI assistance and Apple ecosystem integration. | Swift, SwiftUI, SwiftData, HealthKit, CloudKit |
+| [Rottweiler](https://github.com/hc6q/Rottweiler) | Experimental No-JIT approach to running Android APKs on iOS, based on Husk and QEMU's TCI interpreter. | C/C++, Swift, QEMU, iOS |
+| [GymAI](https://github.com/hc6q/GymAI) | Self-hosted workout journal for weekly planning, set logging and training history, with an optional AI assistant. | Python, FastAPI, SQLite, JavaScript, Docker |
+| [Stremio Volume Keeper](https://github.com/hc6q/stremio-volume-keeper) | Browser extension that remembers and restores the selected Stremio Web playback volume between episodes. | JavaScript, browser APIs |
 
-- [Rottweiler](https://github.com/hc6q/Rottweiler) — My ongoing adaptation of [Husk](https://github.com/Leviidev/Husk) to support Android emulation on iOS without JIT, using QEMU's TCI interpreter. Experimental.
+## Interests & current direction
 
-## Independent AI research
+I'm especially interested in building software that connects different layers of a system: hardware and signal processing, native applications, efficient runtimes, and practical AI features.
 
-I conduct independent experiments on language models, focusing on weight compressibility, activation dynamics, attention mechanisms and KV cache efficiency.
+I also explore machine-learning behavior and model efficiency through independent experiments. Research work is exploratory and should not be read as peer-reviewed results.
 
-- Experimental analysis of Pythia and GPT-2 checkpoints using Python and PyTorch.
-- Reproducible experimental pipelines, statistical analysis and CPU inference benchmarks.
-- Hypothesis-driven experiments, documentation of negative results and technical manuscripts in LaTeX.
+## Collaboration
 
-This research is currently private and has not undergone peer review.
+Interested in remote, project-based work involving application development, Python automation, API integrations, systems software, debugging, and technical documentation.
 
-## Freelance interests
-
-Remote, project-based work involving web development, Python automation, API integrations, bug fixes, technical documentation, AI evaluation and research engineering.
-
-Open to discussing project scope, deliverables and collaboration through GitHub.
+Feel free to explore the repositories or reach out through GitHub.
